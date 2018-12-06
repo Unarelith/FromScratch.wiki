@@ -2,6 +2,14 @@
 
 `fs_barrel.register_barrel(node_name, node_description, node_texture)`
 
+Example: `fs_barrel.register_barrel("fs_barrel:barrel_wood", "Wooden Barrel", "default_wood.png")`
+
+## Register a new Infested Leaves type
+
+`fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
+
+Example: `fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")`
+
 ## Register a new Crucible type
 
 `fs_crucible.register_crucible(node_name, node_infos)`
@@ -11,3 +19,28 @@
 - `input`: name of the node allowed for input
 - `fluid`: name of the output fluid (currently only `water` and `lava` are supported)
 - `tiles`: same thing as in `minetest.register_node`
+
+Example:
+```lua
+fs_crucible.register_crucible("fs_crucible:crucible", {
+	name = "Crucible",
+	input = "default:cobble",
+	fluid = "lava",
+
+	tiles = {
+		-- up, down, right, left, back, front
+		"fs_crucible_top.png",
+		"fs_crucible_top.png",
+		"fs_crucible_side.png",
+		"fs_crucible_side.png",
+		"fs_crucible_side.png",
+		"fs_crucible_side.png"
+	},
+})
+```
+
+## More?
+
+Well this API is currently quite small but I've already planned a few things, like:
+- Custom recipe creation for barrels/crucibles
+- Drop modification and custom blocks for sieve
