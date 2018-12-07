@@ -13,38 +13,6 @@ fs_barrel.register_barrel("fs_barrel:barrel_wood", {
 })
 ```
 
-# `fs_core`
-
-## Subentity system
-
-### Register a new subentity
-
-- `fs_core.register_subentity(name, width, height, default_item)`
-
-Example:
-```lua
-fs_core.register_subentity("fs_barrel:barrel_entity, 10 / 16, 12 / 16, "default:dirt")`
-```
-
-### Helper functions
-
-- `fs_core.get_subentity(pos, name)`
-- `fs_core.remove_subentity(pos, name)`
-
-## Register a new Infested Leaves type
-
-- `fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
-
-Example:
-```lua
-fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")
-```
-
-## Misc
-
-- `fs_core.drop_item_stack(pos, itemstack)`
-- `fs_core.give_item_to_player(player, handstack, itemstack)`
-
 # `fs_crucible`
 
 ## Register a new Crucible type
@@ -75,6 +43,38 @@ fs_crucible.register_crucible("fs_crucible:crucible", {
 	},
 })
 ```
+
+# `fs_core`
+
+## Subentity system
+
+## Register a new Infested Leaves type
+
+- `fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
+
+Example:
+```lua
+fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")
+```
+
+### Register a new subentity
+
+- `fs_core.register_subentity(name, width, height, default_item)`
+
+Example:
+```lua
+fs_core.register_subentity("fs_barrel:barrel_entity, 10 / 16, 12 / 16, "default:dirt")`
+```
+
+### Helper functions
+
+- `fs_core.get_subentity(pos, name)`
+- `fs_core.remove_subentity(pos, name)`
+
+## Misc
+
+- `fs_core.drop_item_stack(pos, itemstack)`
+- `fs_core.give_item_to_player(player, handstack, itemstack)`
 
 # More stuff to come
 
