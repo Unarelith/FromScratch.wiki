@@ -63,7 +63,7 @@ fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves
 
 Example:
 ```lua
-fs_core.register_subentity("fs_barrel:barrel_entity, 10 / 16, 12 / 16, "default:dirt")`
+fs_core.register_subentity("fs_barrel:barrel_entity", 10 / 16, 12 / 16, "default:dirt")`
 ```
 
 ### Helper functions
