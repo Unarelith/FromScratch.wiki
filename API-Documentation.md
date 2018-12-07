@@ -1,6 +1,8 @@
+# `fs_barrel`
+
 ## Register a new Barrel type
 
-`fs_barrel.register_barrel(name, infos)`
+- `fs_barrel.register_barrel(name, infos)`
 
 Example:
 ```lua
@@ -11,15 +13,37 @@ fs_barrel.register_barrel("fs_barrel:barrel_wood", {
 })
 ```
 
+# `fs_core`
+
+## Subentity system
+
+### Register a new subentity
+
+- `fs_core.register_subentity(name, width, height, default_item)`
+
+Example: `fs_core.register_subentity("fs_barrel:barrel_entity, 10/16, 12/16, "default:dirt")`
+
+### Helper functions
+
+- `fs_core.get_subentity(pos, name)`
+- `fs_core.remove_subentity(pos, name)`
+
 ## Register a new Infested Leaves type
 
-`fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
+- `fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
 
 Example: `fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")`
 
+## Misc
+
+- `fs_core.drop_item_stack(pos, itemstack)`
+- `fs_core.give_item_to_player(player, handstack, itemstack)`
+
+# `fs_crucible`
+
 ## Register a new Crucible type
 
-`fs_crucible.register_crucible(node_name, node_infos)`
+- `fs_crucible.register_crucible(node_name, node_infos)`
 
 `node_infos` is a table containing these fields:
 - `name`: human readable name like `Wooden Crucible`
@@ -46,7 +70,7 @@ fs_crucible.register_crucible("fs_crucible:crucible", {
 })
 ```
 
-## More?
+# More stuff to come
 
 Well this API is currently quite small but I've already planned a few things, like:
 - Custom recipe creation for barrels/crucibles
