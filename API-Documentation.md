@@ -46,8 +46,6 @@ fs_crucible.register_crucible("fs_crucible:crucible", {
 
 # `fs_core`
 
-## Subentity system
-
 ## Register a new Infested Leaves type
 
 - `fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
@@ -56,6 +54,8 @@ Example:
 ```lua
 fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")
 ```
+
+## Subentity system
 
 ### Register a new subentity
 
