@@ -21,7 +21,10 @@ fs_barrel.register_barrel("fs_barrel:barrel_wood", {
 
 - `fs_core.register_subentity(name, width, height, default_item)`
 
-Example: `fs_core.register_subentity("fs_barrel:barrel_entity, 10/16, 12/16, "default:dirt")`
+Example:
+```lua
+fs_core.register_subentity("fs_barrel:barrel_entity, 10 / 16, 12 / 16, "default:dirt")`
+```
 
 ### Helper functions
 
@@ -32,7 +35,10 @@ Example: `fs_core.register_subentity("fs_barrel:barrel_entity, 10/16, 12/16, "de
 
 - `fs_core.register_infested_leaves_type(leaves_name, node_name, texture, special_texture)`
 
-Example: `fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")`
+Example:
+```lua
+fs_core.register_infested_leaves_type("default:leaves", "fs_core:infested_leaves", "default_leaves.png", "default_leaves_simple.png")
+```
 
 ## Misc
 
