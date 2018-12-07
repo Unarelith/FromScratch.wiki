@@ -1,8 +1,15 @@
 ## Register a new Barrel type
 
-`fs_barrel.register_barrel(node_name, node_description, node_texture)`
+`fs_barrel.register_barrel(name, infos)`
 
-Example: `fs_barrel.register_barrel("fs_barrel:barrel_wood", "Wooden Barrel", "default_wood.png")`
+Example:
+```lua
+fs_barrel.register_barrel("fs_barrel:barrel_wood", {
+	name = "Wooden Barrel",
+	texture = "default_wood.png",
+	accepted_fluids = {"default:water_source"},
+})
+```
 
 ## Register a new Infested Leaves type
 
