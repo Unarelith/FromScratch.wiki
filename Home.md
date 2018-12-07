@@ -1,1 +1,1 @@
-Welcome to the FromScratch wiki!
+- [API Documentation](https://github.com/Quent42340/FromScratch/wiki/API-Documentation)
