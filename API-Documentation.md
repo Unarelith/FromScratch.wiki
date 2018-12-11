@@ -44,6 +44,17 @@ fs_crucible.register_crucible("fs_crucible:crucible", {
 })
 ```
 
+# `fs_sieve`
+
+## Register new Ore Pieces
+
+- `fs_sieve.register_ore_piece = function(name, description, color, lump)`
+
+Example:
+```lua
+fs_sieve.register_ore_piece("gold_ore", "Gold Ore Piece", "#ffff00", "default:gold_lump")
+```
+
 # `fs_core`
 
 ## Register a new Infested Leaves type
