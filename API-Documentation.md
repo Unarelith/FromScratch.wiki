@@ -48,7 +48,7 @@ fs_crucible.register_crucible("fs_crucible:crucible", {
 
 ## Register new Ore Pieces
 
-- `fs_sieve.register_ore_piece = function(name, description, color, lump)`
+- `fs_sieve.register_ore_piece(name, description, color, lump)`
 
 Example:
 ```lua
